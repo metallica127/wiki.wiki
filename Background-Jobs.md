@@ -14,4 +14,12 @@ hit CTRL+Z and then run command:
 ***
 
 ##### Stop background job:    
-`fg %1`
+`fg %1`  
+
+**OR** 
+
+`sudo kill process_name/pid`  
+
+Note: to find out pid:  
+`pgrep process_name`  
+`pgrep -n`                # The most recent process started  
