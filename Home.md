@@ -1,10 +1,15 @@
 ##BASH
 - background jobs  
+
 ***
 
-## AWS
-- fog  
+
+##AWS
+ - fog  
+
 ***
 
 ## GIT
-- totally reset changes  
+ - totally reset changes
+
+***
