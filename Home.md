@@ -1,5 +1,5 @@
 ##BASH
-- background jobs  
+- [Background jobs](https://github.com/metallica127/wiki/wiki/Background-Jobs) 
 
 ***
 
