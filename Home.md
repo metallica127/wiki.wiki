@@ -1,8 +1,10 @@
-##BASH tips
-
+##BASH
+- background jobs
 ***
 
-## AWS tips
-### fog
-
+## AWS
+- fog
 ***
+
+## GIT
+- totally reset changes
