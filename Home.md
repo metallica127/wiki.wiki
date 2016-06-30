@@ -24,4 +24,4 @@
 ***  
 
 ## Ruby  
-  - Debug
+  - Debug ruby scripts
