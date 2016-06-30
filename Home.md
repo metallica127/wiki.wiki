@@ -19,6 +19,6 @@
 
 
 ## GIT
- - totally reset changes
+ - totally reset changes: `git reset --hard @{u}`
 
 ***
