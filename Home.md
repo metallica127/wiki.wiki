@@ -11,7 +11,7 @@
 
 
 ## Docker
- - Quick install
+ - [Quick install](https://github.com/metallica127/wiki/wiki/Docker-quick-install)
  - Weave setup  
 
 ***
