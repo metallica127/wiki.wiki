@@ -20,7 +20,7 @@ hit CTRL+Z and then run command:
 
 `sudo kill process_name/pid`  
 
-Note: to find out pid:  
+Note: to find out pid   
 
 `pgrep process_name`  
 `pgrep -n`                # The most recent process started  
