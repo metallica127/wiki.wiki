@@ -21,4 +21,7 @@
 ## GIT
  - totally reset changes: `git reset --hard @{u}`
 
-***
+***  
+
+## Ruby  
+  - Debug
