@@ -21,6 +21,7 @@
 
 ## GIT
  - totally reset changes: `git reset --hard @{u}`
+ - change last commit message: `git --ammend`  
 
 ***  
 
