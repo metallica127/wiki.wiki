@@ -1,6 +1,7 @@
 ##BASH
 - [Background jobs](https://github.com/metallica127/wiki/wiki/Background-Jobs) 
-- Force umount: `sudo umount -l path/to/target/`  
+- Force umount: `sudo umount -l path/to/target/` 
+- List amount of arguments:  `$#`
 
 ***
 
