@@ -28,3 +28,4 @@
 
 ## Ruby  
   - Debug ruby scripts
+  - Check syntax without running script: `ruby -c /path/to/script.rb`
