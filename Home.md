@@ -2,6 +2,7 @@
 - [Background jobs](https://github.com/metallica127/wiki/wiki/Background-Jobs) 
 - Force umount: `sudo umount -l path/to/target/` 
 - List amount of arguments:  `$#`
+- Get chmod number of file or directory: `stat --format '%a' <file>` 
 
 ***
 
