@@ -8,7 +8,8 @@
 
 ##AWS
  - fog  
- - OpenVPN  
+ - OpenVPN
+ - Get data from within instance: `ec2matadata -h`  
 
 ***
 
