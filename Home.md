@@ -1,4 +1,4 @@
-##BASH
+## BASH
 - [Background jobs](https://github.com/metallica127/wiki/wiki/Background-Jobs) 
 - Force umount: `sudo umount -l path/to/target/` 
 - List amount of arguments:  `$#`
@@ -6,7 +6,7 @@
 
 ***
 
-##AWS
+## AWS
  - fog  
  - OpenVPN
  - Get data from within instance: `ec2matadata -h`  
