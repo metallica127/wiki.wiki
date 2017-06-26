@@ -18,7 +18,7 @@ iface lo inet loopback
 # interfaces(5) file used by ifup(8) and ifdown(8)
 auto lo
 iface lo inet loopback
-\#  The primary network interface
+#  The primary network interface
 auto eth0
 iface eth0 inet static
         address $ip_addr
@@ -31,8 +31,10 @@ iface eth0 inet static
  `/bin/bash -c "echo 'nameserver 8.8.8.8' > /etc/resolv.conf"`
 
  - Reboot or restart your interface:  
- `ifdown --force eth0
+ ```bash
+ifdown --force eth0
 ifup --force eth0`
+```
 
 ## By script: 
  - Run `sudo /home/vagrant/gexstarter/static_ip_helper.rb` and follow instructions
