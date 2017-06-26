@@ -14,7 +14,8 @@ iface lo inet loopback
  - You need to know your own static ip, gateway ip and net mask.
   
  - Assuming that your main interface name `eth0` (it can also have *en* prefix and be like `enp3s0`) you should change it to this:  
-<code># interfaces(5) file used by ifup(8) and ifdown(8)
+```bash
+# interfaces(5) file used by ifup(8) and ifdown(8)
 auto lo
 iface lo inet loopback
 \#  The primary network interface
@@ -24,9 +25,9 @@ iface eth0 inet static
         netmask $mask
         gateway $gateway
         dns-nameservers 8.8.8.8
-</code>
+```
 
- - You need also change your *resolv.conf* file:  
+ - You also need to change your *resolv.conf* file:  
  `/bin/bash -c "echo 'nameserver 8.8.8.8' > /etc/resolv.conf"`
 
  - Reboot or restart your interface:  
