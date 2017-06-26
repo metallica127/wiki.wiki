@@ -11,7 +11,7 @@ auto lo
 iface lo inet loopback
 ```
 
- - You need to know your own static ip, gateway ip and net mask.
+ - You need to know your static $ip_addr, $gateway and $mask.
   
  - Assuming that your main interface name `eth0` (it can also have *en* prefix and be like `enp3s0`) you should change it to this:  
 ```bash
