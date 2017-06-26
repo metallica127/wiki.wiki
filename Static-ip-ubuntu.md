@@ -5,9 +5,11 @@
 `route |grep default |awk  ' {print $8} '` or just select it from `ifconfig`
 
  - Open */etc/network/interfaces*, you'll see something like this:  
-`# interfaces(5) file used by ifup(8) and ifdown(8)
+```bash
+# interfaces(5) file used by ifup(8) and ifdown(8)
 auto lo
-iface lo inet loopback`
+iface lo inet loopback
+```
 
  - You need to know your own static ip, gateway ip and net mask.
   
